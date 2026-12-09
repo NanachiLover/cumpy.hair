@@ -1,0 +1,141 @@
+body{
+    background-color: #535353;
+}
+
+h1{
+    color: #fbfbfe;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    font-size: 4.5em;
+}
+
+#cumphair{
+    width: 320px;
+    height: 383px;
+    margin: auto;
+
+}
+
+#af{
+    font-family: "Comic Sans MS";
+    font-size: 4em;
+}
+
+#gallery{
+    border: #fbfbfe dashed 0px;
+    text-align: left;
+    margin: 5%;
+
+}
+
+.gallery img{
+    width: 30%;
+    height: auto;
+}
+
+#notgallery{
+    border: #fbfbfe dashed 0px;
+    text-align: center;
+
+}
+
+.notgallery img{
+    width: 15%;
+    height: auto;
+}
+
+#incoming{
+    width: 50%;
+    float: left;
+}
+
+#gallerybutt{
+    text-align: center;
+}
+
+.gallerybutt button{
+    padding: 4px 12px;
+    font-size: 28px;
+    background-color: #237f93;
+    border-style: outset;
+    border-color: #064351;
+    border-width: 6px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    color: #fbfbfe;
+    font-family: "Comic Sans MS";
+    text-align: center;
+    width: 15%;
+    height: auto;
+}
+
+.gallerybutt button:hover{
+    transition-duration: .4s;
+    background-color: #186576;
+    border-style: inset;
+    border-color: #04404d;
+    color: #dadae3;
+}
+
+#minigif{
+    text-align: center;
+}
+.minigif img{
+    width: 7%;
+    height: auto;
+    margin: -2px;
+    border: none;
+}
+
+#butts{
+    text-align: center;
+    margin: 40px;
+}
+
+#homebutt{
+    padding: 12px 32px;
+    font-size: 48px;
+    background-color: #43414d;
+    border-style: outset;
+    border-color: #555362;
+    border-width: 6px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    color: #fbfbfe;
+    font-family: "Comic Sans MS";
+}
+
+
+#homebutt:hover{
+    transition-duration: .4s;
+    background-color: #2f2d37;
+    border-style: inset;
+    border-color: #413f4b;
+    color: #dadae3;
+}
+
+#butter{
+    padding: 4px 12px;
+    font-size: 28px;
+    background-color: #ff8f57;
+    border-style: outset;
+    border-color: #dc703b;
+    border-width: 6px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    color: #fbfbfe;
+    font-family: "Comic Sans MS";
+    text-align: center;
+}
+
+#butter:hover{
+    transition-duration: .4s;
+    background-color: #d5713f;
+    border-style: inset;
+    border-color: #d06833;
+    color: #dadae3;
+}
+
+#arrow{
+    text-align: center;
+}
